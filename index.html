@@ -4,26 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Медведя — Сувенирная продукция с логотипом оптом в Минске</title>
-    
-    <!-- Премиальные Google Шрифты -->
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
-    
-    <!-- Иконки для интерфейса -->
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+
     <style>
         :root {
-            --brand-orange: #ff4e26;      /* Сочный кораллово-оранжевый */
-            --brand-orange-grad: linear-gradient(135deg, #ff5e3a 0%, #ff3b0f 100%);
-            --brand-blue: #00bcd4;        /* Премиальный циановый акцент */
-            --brand-blue-hover: #00acc1;
-            --dark-slate: #1a1e24;        /* Глубокий антрацит */
-            --dark-card: #232931;         /* Карточки в темных блоках */
-            --bg-light: #f5f7fa;          /* Мягкий светлый фон */
-            --text-dark: #1e293b;         /* Темный slate для текста */
-            --text-muted: #64748b;        
+            --brand-teal: #3AC1B8;
+            --brand-teal-grad: linear-gradient(135deg, #5CD4C9 0%, #26afa4 100%);
+            --brand-blue: #2AAFA4;
+            --brand-blue-hover: #249C92;
+            --dark-slate: #1D4E49;
+            --dark-card: #1D3634;
+            --bg-light: #f2f9f8;
+            --text-dark: #1e293b;
+            --text-muted: #64748b;
             --shadow-sm: 0 2px 8px rgba(0,0,0,0.04);
             --shadow-md: 0 10px 30px rgba(0,0,0,0.06);
             --shadow-lg: 0 20px 40px rgba(0,0,0,0.12);
@@ -52,16 +50,16 @@
         }
 
         header {
-            background: rgba(26, 30, 36, 0.98);
+            background: rgba(255, 255, 255, 0.98);
             backdrop-filter: blur(10px);
             -webkit-backdrop-filter: blur(10px);
-            color: #ffffff;
+            color: var(--text-dark);
             position: fixed;
             width: 100%;
             top: 0;
             z-index: 1000;
-            box-shadow: 0 4px 30px rgba(0,0,0,0.15);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
         }
 
         .header-wrap {
@@ -76,7 +74,7 @@
             align-items: center;
             gap: 12px;
             text-decoration: none;
-            color: #ffffff;
+            color: var(--text-dark);
         }
 
         nav ul {
@@ -86,7 +84,7 @@
         }
 
         nav a {
-            color: #cbd5e1;
+            color: var(--text-muted);
             text-decoration: none;
             font-size: 13.5px;
             font-weight: 600;
@@ -104,12 +102,12 @@
             left: 0;
             width: 0;
             height: 2px;
-            background-color: var(--brand-orange);
+            background-color: var(--brand-teal);
             transition: var(--transition);
         }
 
         nav a:hover {
-            color: #ffffff;
+            color: var(--text-dark);
         }
 
         nav a:hover::after {
@@ -124,23 +122,21 @@
         }
 
         .header-phones a {
-            color: #ffffff;
+            color: var(--text-dark);
             text-decoration: none;
             display: block;
             transition: var(--transition);
         }
 
         .header-phones a:hover {
-            color: var(--brand-orange);
+            color: var(--brand-teal);
         }
 
         .hero {
             margin-top: 73px;
-            background: linear-gradient(rgba(10, 14, 20, 0.88), rgba(10, 14, 20, 0.8)), 
-                        url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=1920') no-repeat center;
-            background-size: cover;
+            background: linear-gradient(135deg, #eaf7f6 0%, #dcf1ef 100%);
             padding: var(--section-spacing) 0;
-            color: #ffffff;
+            color: var(--text-dark);
             position: relative;
             overflow: hidden;
         }
@@ -152,7 +148,7 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: radial-gradient(circle at 80% 20%, rgba(255, 78, 38, 0.15) 0%, transparent 50%);
+            background: radial-gradient(circle at 80% 20%, rgba(58, 193, 184, 0.14) 0%, transparent 50%);
             pointer-events: none;
         }
 
@@ -175,22 +171,22 @@
             margin-bottom: 24px;
             font-weight: 900;
             letter-spacing: -0.5px;
-            color: #ffffff;
+            color: var(--text-dark);
         }
 
         .hero p {
             font-size: 18px;
-            color: #cbd5e1;
+            color: var(--text-muted);
             line-height: 1.6;
-            border-left: 3px solid var(--brand-orange);
+            border-left: 3px solid var(--brand-teal);
             padding-left: 16px;
         }
 
         .banner-form {
-            background: var(--brand-orange-grad);
+            background: var(--brand-teal-grad);
             padding: 40px;
             border-radius: 16px;
-            box-shadow: 0 20px 50px rgba(255, 78, 38, 0.25);
+            box-shadow: 0 20px 50px rgba(58, 193, 184, 0.25);
             position: relative;
             z-index: 2;
         }
@@ -230,13 +226,11 @@
             box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.15);
         }
 
-        /* Единая система CTA: во всех формах кнопка использует фирменный оранжевый градиент,
-           а не разные цвета в разных блоках, как было раньше (голубая в hero, оранжевая в футере) */
         .submit-btn {
             width: 100%;
             padding: 14px;
-            background: var(--dark-slate);
-            color: #ffffff;
+            background: #ffffff;
+            color: var(--brand-blue);
             border: none;
             border-radius: 8px;
             font-size: 15px;
@@ -245,13 +239,24 @@
             letter-spacing: 1px;
             cursor: pointer;
             transition: var(--transition);
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
         }
 
         .submit-btn:hover {
-            background: #000000;
+            background: var(--brand-blue);
+            color: #ffffff;
             transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+        }
+
+        /* Primary CTA gets a subtle glow so it reads as THE main action on the page */
+        .banner-form .submit-btn {
+            animation: ctaGlow 2.6s ease-in-out infinite;
+        }
+
+        @keyframes ctaGlow {
+            0%, 100% { box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12); }
+            50% { box-shadow: 0 6px 24px rgba(255, 255, 255, 0.55); }
         }
 
         .features-triad {
@@ -278,16 +283,16 @@
             transform: translateY(-6px);
             background: #ffffff;
             box-shadow: var(--shadow-lg);
-            border-color: rgba(255, 78, 38, 0.1);
+            border-color: rgba(58, 193, 184, 0.15);
         }
 
         .triad-icon {
             font-size: 28px;
-            color: var(--brand-orange);
+            color: var(--brand-teal);
             margin-bottom: 24px;
             width: 60px;
             height: 60px;
-            background: rgba(255, 78, 38, 0.08);
+            background: rgba(58, 193, 184, 0.1);
             border-radius: 12px;
             display: flex;
             align-items: center;
@@ -296,7 +301,7 @@
         }
 
         .triad-item:hover .triad-icon {
-            background: var(--brand-orange);
+            background: var(--brand-teal);
             color: #ffffff;
         }
 
@@ -307,8 +312,8 @@
             line-height: 1.5;
         }
 
-        .orange-info-bar {
-            background: var(--brand-orange-grad);
+        .highlight-bar {
+            background: var(--brand-teal-grad);
             color: #ffffff;
             padding: var(--section-spacing) 0;
             text-align: center;
@@ -316,7 +321,7 @@
             overflow: hidden;
         }
 
-        .orange-info-bar::after {
+        .highlight-bar::after {
             content: '';
             position: absolute;
             top: -50%;
@@ -327,7 +332,7 @@
             pointer-events: none;
         }
 
-        .orange-info-bar h2 {
+        .highlight-bar h2 {
             font-family: 'Montserrat', sans-serif;
             font-size: 28px;
             text-transform: uppercase;
@@ -337,9 +342,6 @@
             line-height: 1.3;
         }
 
-        /* Вместо карточек-прямоугольников (которые повторяют форму блоков выше
-           по странице) — лёгкий ряд без фонов, с круглыми иконками и тонкими
-           разделителями между пунктами */
         .info-points {
             display: flex;
             justify-content: center;
@@ -358,14 +360,14 @@
         }
 
         .info-point i {
-            width: 44px;
-            height: 44px;
+            width: 64px;
+            height: 64px;
             border-radius: 50%;
             background: rgba(255, 255, 255, 0.15);
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 18px;
+            font-size: 26px;
             margin-bottom: 18px;
         }
 
@@ -387,7 +389,7 @@
 
         .catalog-section {
             padding: var(--section-spacing) 0;
-            background-color: var(--bg-light);
+            background-color: #ffffff;
         }
 
         .main-title {
@@ -402,7 +404,7 @@
         }
 
         .main-title span {
-            color: var(--brand-orange);
+            color: var(--brand-teal);
         }
 
         .sub-title {
@@ -440,6 +442,7 @@
             height: 230px;
             overflow: hidden;
             position: relative;
+            background: var(--bg-light);
         }
 
         .catalog-img img {
@@ -453,8 +456,6 @@
             transform: scale(1.08);
         }
 
-        /* Фиксированная высота подписи + центрирование текста по вертикали,
-           чтобы карточки с короткими и длинными названиями выглядели одинаково ровно */
         .catalog-label {
             background: #ffffff;
             color: var(--text-dark);
@@ -464,6 +465,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
+            gap: 8px;
             font-size: 14px;
             font-weight: 700;
             text-transform: uppercase;
@@ -474,15 +476,24 @@
             letter-spacing: 0.5px;
         }
 
+        .catalog-badge-icon {
+            font-size: 13px;
+            opacity: 0.65;
+        }
+
         .catalog-item:hover .catalog-label {
-            background: var(--brand-orange);
+            background: var(--brand-teal);
             color: #ffffff;
-            border-top-color: var(--brand-orange);
+            border-top-color: var(--brand-teal);
+        }
+
+        .catalog-item:hover .catalog-badge-icon {
+            opacity: 1;
         }
 
         .branding-section {
-            background: var(--dark-slate);
-            color: #ffffff;
+            background: var(--bg-light);
+            color: var(--text-dark);
             padding: var(--section-spacing) 0;
             text-align: center;
             position: relative;
@@ -494,13 +505,14 @@
             text-transform: uppercase;
             margin-bottom: 20px;
             font-weight: 900;
+            color: var(--text-dark);
         }
 
         .branding-section .desc {
             max-width: 850px;
             margin: 0 auto 60px;
             font-size: 16px;
-            color: #94a3b8;
+            color: var(--text-muted);
             line-height: 1.7;
         }
 
@@ -510,55 +522,66 @@
             flex-wrap: wrap;
             gap: 40px;
         }
+.method-item { 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    width: 180px; 
+} 
 
-        .method-item {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            width: 180px;
-        }
+.method-circle { 
+    width: 126px; 
+    height: 126px; 
+    border-radius: 50%; /* Сделали кружочки идеально круглыми */
+    border: 1px solid rgba(0, 0, 0, 0.04); 
+    margin-bottom: 18px; 
+    box-shadow: var(--shadow-md); 
+    transition: var(--transition); 
+    background: #ffffff; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    overflow: hidden; /* Обрезает углы фотографии по контуру круга */
+} 
 
-        .method-circle {
-            width: 96px;
-            height: 96px;
-            border-radius: 22px;
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            margin-bottom: 18px;
-            box-shadow: var(--shadow-lg);
-            transition: var(--transition);
-            background: var(--dark-card);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 34px;
-            color: var(--brand-orange);
-        }
+.method-item:hover .method-circle { 
+    transform: translateY(-6px); 
+    border-color: var(--brand-teal); 
+    box-shadow: 0 10px 25px rgba(58, 193, 184, 0.35); 
+    /* Фоновый цвет (background) убран, так как его все равно перекроет фото */
+} 
 
-        .method-item:hover .method-circle {
-            transform: translateY(-6px);
-            border-color: var(--brand-orange);
-            box-shadow: 0 10px 25px rgba(255, 78, 38, 0.3);
-            background: rgba(255, 78, 38, 0.12);
-        }
+/* Стили для самих изображений */
+.method-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Фотография аккуратно заполняет круг без искажения пропорций */
+    transition: var(--transition);
+}
 
-        .method-item span {
-            font-size: 13px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            color: #cbd5e1;
-            transition: var(--transition);
-        }
+/* Опционально: легкое увеличение фото при наведении */
+.method-item:hover .method-img {
+    transform: scale(1.08);
+}
 
-        .method-item:hover span {
-            color: #ffffff;
-        }
+.method-item span { 
+    font-size: 13px; 
+    font-weight: 700; 
+    text-transform: uppercase; 
+    letter-spacing: 1px; 
+    color: var(--text-muted); 
+    transition: var(--transition); 
+} 
+
+.method-item:hover span { 
+    color: var(--text-dark); 
+}
 
         .footer-contacts {
-            background: #111418;
+            background: linear-gradient(135deg, #1ab3a6 0%, #2b867d 100%);
             color: #ffffff;
             padding: var(--section-spacing) 0;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
         }
 
         .footer-grid {
@@ -588,7 +611,7 @@
             align-items: center;
             gap: 20px;
             margin-bottom: 24px;
-            color: #94a3b8;
+            color: rgba(255, 255, 255, 0.75);
             font-size: 18px;
             line-height: 1.5;
             text-decoration: none;
@@ -598,7 +621,7 @@
             width: 36px;
             text-align: center;
             font-size: 28px;
-            color: #ff4e26;
+            color: #ffffff;
             flex-shrink: 0;
         }
 
@@ -607,15 +630,15 @@
         }
 
         a.contact-line:hover {
-            color: #fff;
+            color: #ffffff;
         }
 
-        .bottom-form-box {
-            background: var(--brand-orange-grad);
-            padding: 40px;
-            border-radius: 16px;
-            box-shadow: 0 20px 50px rgba(255, 78, 38, 0.25);
-        }
+       .bottom-form-box {
+    background: linear-gradient(135deg, #eaf7f6 0%, #dcf1ef 100%);
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
 
         .bottom-form-box h3 {
             font-family: 'Montserrat', sans-serif;
@@ -626,11 +649,26 @@
             font-weight: 800;
             line-height: 1.3;
             letter-spacing: 0.5px;
-            color: #ffffff;
+           color: var(--text-dark);
         }
+        .bottom-form-box .input-field {
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    color: var(--text-dark);
+}
+
+.bottom-form-box .input-field::placeholder {
+    color: var(--text-muted);
+}
+
+.bottom-form-box .input-field:focus {
+    background: #ffffff;
+    border-color: var(--brand-teal);
+    box-shadow: 0 0 0 4px rgba(58, 193, 184, 0.15);
+}
 
         .logo-img {
-            height: 70px;
+            height: 65px;
             width: auto;
             display: block;
         }
@@ -639,16 +677,17 @@
             display: block;
             width: 200px;
             height: auto;
-            margin-left: 15px;
+            margin-left: 10px;
         }
 
         .sub-footer {
-            background: #0b0d10;
-            padding: 24px 0;
-            text-align: center;
-            font-size: 13px;
-            color: #64748b;
-        }
+    background: linear-gradient(135deg, #1ab3a6 0%, #2b867d 100%);
+    padding: 24px 0;
+    text-align: center;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.75);
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
 
         @keyframes fadeInUp {
             from {
@@ -667,7 +706,7 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: rgba(15, 23, 42, 0.8);
+            background: rgba(29, 78, 73, 0.55);
             backdrop-filter: blur(8px);
             -webkit-backdrop-filter: blur(8px);
             z-index: 2000;
@@ -702,7 +741,7 @@
         }
 
         .modal-header {
-            background: var(--brand-orange-grad);
+            background: var(--brand-teal-grad);
             padding: 24px 30px;
             color: #ffffff;
             position: relative;
@@ -751,8 +790,8 @@
 
         .modal-body .input-field:focus {
             background: #ffffff;
-            border-color: var(--brand-orange);
-            box-shadow: 0 0 0 4px rgba(255, 78, 38, 0.1);
+            border-color: var(--brand-teal);
+            box-shadow: 0 0 0 4px rgba(58, 193, 184, 0.12);
         }
 
         .modal-body .input-field::placeholder {
@@ -760,20 +799,56 @@
         }
 
         .modal-body .submit-btn {
-            background: var(--brand-orange-grad);
-            box-shadow: 0 4px 15px rgba(255, 78, 38, 0.2);
+            background: var(--brand-teal-grad);
+            color: #ffffff;
+            box-shadow: 0 4px 15px rgba(58, 193, 184, 0.2);
         }
 
         .modal-body .submit-btn:hover {
-            background: var(--brand-orange);
-            box-shadow: 0 6px 20px rgba(255, 78, 38, 0.3);
+            background: var(--brand-teal);
+            color: #ffffff;
+            box-shadow: 0 6px 20px rgba(58, 193, 184, 0.3);
         }
 
         .hidden {
             display: none !important;
         }
 
-        /* Адаптивность */
+        /* Sticky mobile action bar — keeps call/order reachable since header is not fixed on mobile */
+        .mobile-sticky-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1500;
+            background: var(--brand-teal-grad);
+            box-shadow: 0 -6px 20px rgba(0,0,0,0.15);
+        }
+
+        .mobile-sticky-bar-inner {
+            display: flex;
+        }
+
+        .mobile-sticky-bar a {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 8px;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+        }
+
+        .mobile-sticky-bar a + a {
+            border-left: 1px solid rgba(255,255,255,0.25);
+        }
+
         @media(max-width: 992px) {
             :root {
                 --section-spacing: 64px;
@@ -830,20 +905,23 @@
             .main-title { font-size: 26px; }
             .sub-title { margin-bottom: 36px; }
 
-            .orange-info-bar h2 { font-size: 21px; margin-bottom: 32px; }
+            .highlight-bar h2 { font-size: 21px; margin-bottom: 32px; }
 
             .catalog-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
             .catalog-img { height: 130px; }
             .catalog-label { padding: 12px; font-size: 12px; min-height: 48px; }
 
             .branding-section h2 { font-size: 22px; }
-            .method-circle { width: 68px; height: 68px; border-radius: 16px; font-size: 24px; }
+            .method-circle { width: 68px; height: 68px; font-size: 24px; }
             .method-item { width: 96px; }
             .method-item span { font-size: 11px; }
 
             .bottom-form-box, .modal-body { padding: 24px; }
             .contact-line { font-size: 15px; }
             .contact-line i { font-size: 20px; width: 28px; }
+
+            .mobile-sticky-bar { display: block; }
+            body { padding-bottom: 58px; }
         }
 
         @media(max-width: 700px) {
@@ -862,7 +940,7 @@
         <div class="container">
             <div class="header-wrap">
                 <a href="#" class="logo-area">
-                    <img src="logo.png" alt="2 Медведя" class="logo-img">
+                    <img src="images/logo.png" alt="2 Медведя" class="logo-img">
                 </a>
                 <nav>
                     <ul>
@@ -909,7 +987,7 @@
             <div class="triad-grid">
                 <div class="triad-item">
                     <div class="triad-icon">
-                        <i class="fa-regular fa-folder-open"></i>
+                        <i class="fa-solid fa-boxes-packing"></i>
                     </div>
                     <p>Подберем сувенирную продукцию из ТОПа популярных каталогов</p>
                 </div>
@@ -921,7 +999,7 @@
                 </div>
                 <div class="triad-item">
                     <div class="triad-icon">
-                        <i class="fa-regular fa-pen-to-square"></i>
+                        <i class="fa-solid fa-stamp"></i>
                     </div>
                     <p>Реализуем нанесения логотипа на любые промо сувениры</p>
                 </div>
@@ -929,7 +1007,7 @@
         </div>
     </section>
 
-    <section class="orange-info-bar">
+    <section class="highlight-bar">
         <div class="container">
             <h2>Сувенирная продукция с логотипом оптом. Индивидуальные поставки.</h2>
             <div class="info-points">
@@ -953,101 +1031,135 @@
         <div class="container">
             <h2 class="main-title">Наш <span>Каталог</span></h2>
             <p class="sub-title">Популярная сувенирная продукция</p>
-            
+
             <div class="catalog-grid">
                 <div class="catalog-item">
                     <div class="catalog-img">
-                        <img src="https://images.unsplash.com/photo-1595079676339-1534801ad6cf?auto=format&fit=crop&q=80&w=600" alt="Картонные ароматизаторы">
+                        <img src="images/car-freshener.png" alt="Картонные ароматизаторы">
                     </div>
-                    <a href="#contacts" class="catalog-label">Картонные ароматизаторы</a>
+                    <a href="https://aromagift.by/catalog/aromatizator-kartonniy/" class="catalog-label">Картонные ароматизаторы</a>
                 </div>
                 <div class="catalog-item">
                     <div class="catalog-img">
-                        <img src="https://images.unsplash.com/photo-1547887537-6158d64c35b3?auto=format&fit=crop&q=80&w=600" alt="Автопарфюм с логотипом">
+                        <img src="images/perfume.png" alt="Автопарфюм с логотипом">
                     </div>
-                    <a href="#contacts" class="catalog-label">Автопарфюм с логотипом</a>
+                    <a href="https://aromagift.by/catalog/avtoparfum/" class="catalog-label">Автопарфюм с логотипом</a>
                 </div>
                 <div class="catalog-item">
                     <div class="catalog-img">
-                        <img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?auto=format&fit=crop&q=80&w=600" alt="Ежедневники">
+                        <img src="images/diffuser.png" alt="Ароматические диффузоры">
+                    </div>
+                    <a href="https://aromagift.by/catalog/aromodiffuzor/" class="catalog-label">Ароматические диффузоры</a>
+                </div>
+                <div class="catalog-item">
+                    <div class="catalog-img">
+                        <img src="images/diary.jpg" alt="Ежедневники">
                     </div>
                     <a href="#contacts" class="catalog-label">Ежедневники</a>
                 </div>
                 <div class="catalog-item">
                     <div class="catalog-img">
-                        <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&q=80&w=600" alt="Пакеты с логотипом">
+                        <img src="images/cuaderno.jpg" alt="Блокноты и канцелярия">
                     </div>
-                    <a href="#contacts" class="catalog-label">Пакеты с логотипом</a>
+                    <a href="#contacts" class="catalog-label">Полиграфия</a>
                 </div>
                 <div class="catalog-item">
                     <div class="catalog-img">
-                        <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&q=80&w=600" alt="Кепки и одежда">
+                        <img src="images/regalo.jpg" alt="Текстильные наборы и сумки">
                     </div>
-                    <a href="#contacts" class="catalog-label">Кепки и одежда</a>
+                    <a href="#contacts" class="catalog-label">Подарочные наборы</a>
                 </div>
                 <div class="catalog-item">
                     <div class="catalog-img">
-                        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&q=80&w=600" alt="Рюкзаки">
+                        <img src="images/mochila.jpg" alt="Рюкзаки">
                     </div>
                     <a href="#contacts" class="catalog-label">Рюкзаки</a>
                 </div>
                 <div class="catalog-item">
                     <div class="catalog-img">
-                        <img src="https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&q=80&w=600" alt="Ручки и канцелярия">
+                        <img src="images/t-shirt-logo.png" alt="Футболки и одежда">
                     </div>
-                    <a href="#contacts" class="catalog-label">Ручки и канцелярия</a>
+                    <a href="#contacts" class="catalog-label">Футболки и одежда</a>
                 </div>
                 <div class="catalog-item">
                     <div class="catalog-img">
-                        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&q=80&w=600" alt="Посуда и кружки">
+                        <img src="images/taza.jpg" alt="Посуда и кружки">
                     </div>
                     <a href="#contacts" class="catalog-label">Посуда и кружки</a>
+                </div>
+                <div class="catalog-item">
+                    <div class="catalog-img">
+                        <img src="images/flash.jpg" alt="USB флешки">
+                    </div>
+                    <a href="#contacts" class="catalog-label">USB флешки</a>
+                </div>
+                <div class="catalog-item">
+                    <div class="catalog-img">
+                        <img src="images/fuego.jpg" alt="Зажигалки">
+                    </div>
+                    <a href="#contacts" class="catalog-label">Зажигалки</a>
+                </div>
+                <div class="catalog-item">
+                    <div class="catalog-img">
+                        <img src="images/bolsa-logo.png" alt="Пакеты с логотипом">
+                    </div>
+                    <a href="#contacts" class="catalog-label">Пакеты с логотипом</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="branding-section" id="branding">
-        <div class="container">
-            <h2>Нанесение логотипов на сувенирную продукцию</h2>
-            <p class="desc">Мощная производственная база, техническая и технологическая оснащенность позволяет наносить фирменную символику на рекламно-сувенирную продукцию различных форм, размеров и материалов.</p>
-            
-            <div class="branding-methods">
-                <div class="method-item">
-                    <div class="method-circle"><i class="fa-solid fa-stamp"></i></div>
-                    <span>Тампопечать</span>
-                </div>
-                <div class="method-item">
-                    <div class="method-circle"><i class="fa-solid fa-brush"></i></div>
-                    <span>Шелкография</span>
-                </div>
-                <div class="method-item">
-                    <div class="method-circle"><i class="fa-solid fa-fire"></i></div>
-                    <span>Термотрансфер</span>
-                </div>
-                <div class="method-item">
-                    <div class="method-circle"><i class="fa-solid fa-layer-group"></i></div>
-                    <span>Тиснение</span>
-                </div>
-                <div class="method-item">
-                    <div class="method-circle"><i class="fa-solid fa-gem"></i></div>
-                    <span>Гравировка</span>
-                </div>
-            </div>
-        </div>
-    </section>
+    <section class="branding-section" id="branding"> 
+    <div class="container"> 
+        <h2>Нанесение логотипов на сувенирную продукцию</h2> 
+        <p class="desc">Мощная производственная база, техническая и технологическая оснащенность позволяет наносить фирменную символику на рекламно-сувенирную продукцию различных форм, размеров и материалов.</p> 
+
+        <div class="branding-methods"> 
+            <div class="method-item"> 
+                <div class="method-circle">
+                    <img src="images/1.png" alt="Тампопечать" class="method-img">
+                </div> 
+                <span>Тампопечать</span> 
+            </div> 
+            <div class="method-item"> 
+                <div class="method-circle">
+                    <img src="images/2.png" alt="Шелкография" class="method-img">
+                </div> 
+                <span>Шелкография</span> 
+            </div> 
+            <div class="method-item"> 
+                <div class="method-circle">
+                    <img src="images/3.png" alt="Термотрансфер" class="method-img">
+                </div> 
+                <span>Термотрансфер</span> 
+            </div> 
+            <div class="method-item"> 
+                <div class="method-circle">
+                    <img src="images/4.png" alt="Тиснение" class="method-img">
+                </div> 
+                <span>Тиснение</span> 
+            </div> 
+            <div class="method-item"> 
+                <div class="method-circle">
+                    <img src="images/5.png" alt="Гравировка" class="method-img">
+                </div> 
+                <span>Гравировка</span> 
+            </div> 
+        </div> 
+    </div> 
+</section>
 
     <section class="footer-contacts" id="contacts">
         <div class="container">
             <div class="footer-grid">
                 <div class="contacts-details">
                     <a href="#" class="logo-area">
-                        <img src="logo.png" alt="2 Медведя" class="logo-img-2">
+                        <img src="images/logo-white.png" alt="2 Медведя" class="logo-img-2">
                     </a>
-                    
+
                     <div class="contact-line">
                         <i class="fa-solid fa-location-dot"></i>
-                        <span>220012, Республика Беларусь, г. Минск, ул. Сурганова 2, каб. 71</span>
+                        <span>220012, Республика Беларусь, г. Минск, ул. Сурганова 2, каб. 41</span>
                     </div>
                     <div class="contact-line">
                         <i class="fa-regular fa-clock"></i>
@@ -1079,7 +1191,7 @@
                         <button type="submit" class="submit-btn">Отправить</button>
                     </form>
                     <div id="footer-success-msg" class="hidden text-center py-6">
-                        <div class="text-emerald-500 text-5xl mb-4" style="color: #ff4e26; font-size: 3rem; margin-bottom: 1rem;"><i class="fa-solid fa-circle-check"></i></div>
+                        <div class="text-emerald-500 text-5xl mb-4" style="color: #3AC1B8; font-size: 3rem; margin-bottom: 1rem;"><i class="fa-solid fa-circle-check"></i></div>
                         <h4 class="font-bold text-xl text-slate-800 mb-2">Заявка успешно принята!</h4>
                         <p class="text-slate-500 text-sm">Мы перезвоним вам в течение 15 минут для расчета стоимости.</p>
                     </div>
@@ -1094,6 +1206,13 @@
         </div>
     </div>
 
+    <div class="mobile-sticky-bar">
+        <div class="mobile-sticky-bar-inner">
+            <a href="tel:+375293607545"><i class="fa-solid fa-phone"></i> Позвонить</a>
+            <a href="#order"><i class="fa-solid fa-paper-plane"></i> Оставить заявку</a>
+        </div>
+    </div>
+
     <div class="modal-overlay" id="product-modal">
         <div class="modal-container">
             <div class="modal-header">
@@ -1103,7 +1222,6 @@
                 </button>
             </div>
             <div class="modal-body">
-                <!-- Форма отправки -->
                 <form id="modal-form">
                     <input type="hidden" id="modal-product-name" name="product_name">
                     <input type="text" class="input-field" placeholder="Ваше имя..." required>
@@ -1112,12 +1230,11 @@
                     <button type="submit" class="submit-btn">Отправить</button>
                 </form>
 
-                <!-- Красивое сообщение об успехе без использования alert() -->
                 <div id="modal-success-message" class="hidden text-center py-6">
                     <div class="text-emerald-500 text-5xl mb-4" style="color: #10b981; font-size: 3rem; margin-bottom: 1rem;"><i class="fa-solid fa-circle-check"></i></div>
                     <h3 class="text-xl font-bold text-slate-800 mb-2" style="color: #1e293b; font-size: 1.25rem; font-weight: bold; margin-bottom: 0.5rem;">Спасибо за заявку!</h3>
                     <p class="text-slate-500 text-sm" style="color: #64748b; font-size: 0.875rem;">Мы свяжемся с вами в ближайшее время для обсуждения деталей.</p>
-                    <button type="button" id="modal-success-close" class="submit-btn mt-6" style="margin-top: 1.5rem; background: var(--brand-orange-grad);">Закрыть</button>
+                    <button type="button" id="modal-success-close" class="submit-btn mt-6" style="margin-top: 1.5rem; background: var(--brand-teal-grad); color: #ffffff;">Закрыть</button>
                 </div>
             </div>
         </div>
@@ -1134,31 +1251,52 @@
             const modalSuccessMessage = document.getElementById('modal-success-message');
             const catalogItems = document.querySelectorAll('.catalog-item');
 
-            // Навешиваем событие клика на все товары
+            // Add a small icon to each catalog label so the click behavior is
+            // clear before the user clicks: external link vs. quick-order modal.
+            catalogItems.forEach(item => {
+                const labelElement = item.querySelector('.catalog-label');
+                if (!labelElement) return;
+                const href = labelElement.getAttribute('href');
+                const hasRealLink = href && href !== '#' && href !== '#contacts';
+                const iconClass = hasRealLink ? 'fa-arrow-up-right-from-square' : 'fa-cart-plus';
+                const text = labelElement.textContent.trim();
+                labelElement.innerHTML = `<i class="fa-solid ${iconClass} catalog-badge-icon"></i><span>${text}</span>`;
+            });
+
             catalogItems.forEach(item => {
                 const labelElement = item.querySelector('.catalog-label');
                 item.style.cursor = 'pointer';
 
                 item.addEventListener('click', (e) => {
+                    const href = labelElement ? labelElement.getAttribute('href') : null;
+                    const hasRealLink = href && href !== '#' && href !== '#contacts';
+
+                    if (hasRealLink) {
+                        // Реальная ссылка на товар — переходим по ней, независимо от того,
+                        // по какой части карточки кликнули, модалку не открываем
+                        if (e.target.closest('a') === labelElement) {
+                            return; // клик уже пришёлся на саму ссылку — браузер сам перейдёт
+                        }
+                        e.preventDefault();
+                        window.location.href = href;
+                        return;
+                    }
+
                     e.preventDefault();
-                    
+
                     const productName = labelElement ? labelElement.textContent.trim() : 'Сувенирная продукция';
-                    
-                    // Обновляем заголовок формы и скрытое поле
+
                     modalProductTitle.textContent = `Заявка на: ${productName}`;
                     modalProductInput.value = productName;
 
-                    // Сбрасываем отображение формы
                     modalForm.classList.remove('hidden');
                     modalSuccessMessage.classList.add('hidden');
 
-                    // Открываем модальное окно
                     modalOverlay.classList.add('active');
                     document.body.style.overflow = 'hidden';
                 });
             });
 
-            // Функция закрытия окна
             const closeModal = () => {
                 modalOverlay.classList.remove('active');
                 document.body.style.overflow = '';
@@ -1175,16 +1313,13 @@
                 if (e.key === 'Escape') closeModal();
             });
 
-            // Обработка отправки формы внутри окна
             modalForm.addEventListener('submit', (e) => {
                 e.preventDefault();
-                // Скрываем форму и показываем стильный экран успеха
                 modalForm.classList.add('hidden');
                 modalSuccessMessage.classList.remove('hidden');
                 modalForm.reset();
             });
 
-            // Обработка отправки формы в баннере Hero
             const heroForm = document.getElementById('hero-lead-form');
             const heroSuccessMsg = document.getElementById('hero-success-msg');
             if (heroForm && heroSuccessMsg) {
@@ -1196,7 +1331,6 @@
                 });
             }
 
-            // Обработка отправки формы в футере контактов
             const footerForm = document.getElementById('footer-lead-form');
             const footerSuccessMsg = document.getElementById('footer-success-msg');
             if (footerForm && footerSuccessMsg) {
